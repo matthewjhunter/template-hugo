@@ -21,7 +21,8 @@ jobs:
 
       - uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: latest
+          # Pinned: a new Hugo release can remove settings and break the build.
+          hugo-version: '0.147.9'
           extended: true
 
       - name: Build
